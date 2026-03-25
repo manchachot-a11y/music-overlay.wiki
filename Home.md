@@ -2,7 +2,7 @@
 
 **Music Overlay** is a real-time, desktop audio visualizer and media controller built in Python. It features live audio reactivity, synchronized lyrics fetching, and a "Jam" session feature that allows multiple users to sync their playback states across the internet (Inspired by Spotify, but this one's free).
 
-This documentation will essentially explain every aspect of how the code works. It is partially written by me, and partially AI generated.
+This documentation will essentially explain every aspect of how the code works. The docs are partially written by me, and partially AI generated.
 
 ---
 
