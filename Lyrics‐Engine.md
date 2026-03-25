@@ -6,8 +6,6 @@ The `lyrics_engine.py` module is responsible for fetching, parsing, and caching 
 
 ## High-Level Overview
 
-If you're skimming, here's how the lyrics system works:
-
 ### The API (LRCLIB)
 The application pulls data from [**LRCLIB**](https://github.com/tranxuanthang/lrclib) (`https://github.com/tranxuanthang/lrclib`), a free and open-source API for synced lyrics. It searches using the track name and artist. 
 
