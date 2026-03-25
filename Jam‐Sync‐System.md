@@ -1,4 +1,4 @@
-# The Jam Sync System (`jam_controller.py`)
+# Jam Sync System (`jam_controller.py`)
 
 The `jam_controller.py` module handles the networking layer of the application. It allows multiple users to connect to a shared "room" and synchronize their music playback state (track, position, and play/pause status) over the internet in real-time. Again, this was heavily inspired by Spotify Jams, although I wanted a free solution.
 
