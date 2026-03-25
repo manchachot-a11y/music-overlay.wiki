@@ -7,7 +7,7 @@ The `lyrics_engine.py` module is responsible for fetching, parsing, and caching 
 ## High-Level Overview
 
 ### The API (LRCLIB)
-The application pulls data from [**LRCLIB**](https://github.com/tranxuanthang/lrclib) (`https://github.com/tranxuanthang/lrclib`), a free and open-source API for synced lyrics. It searches using the track name and artist. 
+The application pulls data from [**LRCLIB**](https://github.com/tranxuanthang/lrclib) (`https://github.com/tranxuanthang/lrclib`), a free and open-source API for synced lyrics. It searches using the track name, length, and artist. 
 
 ### Rapid Skip Edge Case
 When a user skips a song, `LyricsThread` constantly checks if the "currently playing" track matches the track it originally requested. If the user skipped ahead, it instantly discards the incoming data and loops back to fetch the new song.
