@@ -40,5 +40,5 @@ Since the Windows Media API only provides read access, this app uses local WebSo
 * [1. Core Application & UI (`main.py`)](Core-Application-&-UI)
 * [2. Threading & Background Tasks](Threading-&-Background-Tasks)
 * [3. The Jam Sync System (`jam_controller.py`)](https://github.com/manchachot-a11y/music-overlay/wiki/Jam%E2%80%90Sync%E2%80%90System)
-* [4. Lyrics Engine (`lyrics_engine.py`)](https://github.com/manchachot-a11y/music-overlay/wiki/Lyrics-Engine)
+* [4. Lyrics Engine (`lyrics_engine.py`)](https://github.com/manchachot-a11y/music-overlay/wiki/Lyrics%E2%80%90Engine)
 * [5. Media Routing & Extensions](Media-Routing-&-Extensions)
