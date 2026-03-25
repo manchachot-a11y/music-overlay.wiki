@@ -37,7 +37,7 @@ Since the Windows Media API only provides read access, this app uses local WebSo
 
 ## Table of Contents
 
-* [1. Core Application & UI (`main.py`)](Core-Application-and-UI)
+* [1. Core Application & UI (`main.py`)](Core-Application-&-UI)
 * [2. Threading & Background Tasks](Threading-and-Background-Tasks)
 * [3. The Jam Sync System (`jam_controller.py`)](Jam-Sync-System)
 * [4. Lyrics Engine (`lyrics_engine.py`)](Lyrics-Engine)
